@@ -1,0 +1,28 @@
+import math 
+#Types
+
+#Data types
+
+#What is data, when we think about programming?
+
+#Integer - a whole number.
+
+# + - * / ** == Operator precedence (BIDMAS?)
+
+#Type conversion
+#kilos = float(input("kilos: "))
+#pounds = 2.2 * kilos
+#print("Pounds:", pounds)
+
+#x = 0
+#for i in range(10):
+ #   x = x + 0.1
+  #  print(x)
+print(math.pi)
+
+
+print(math.sqrt(64))
+
+print (abs(-34))
+
+print(round(34.99))
